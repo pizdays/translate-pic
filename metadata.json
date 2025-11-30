@@ -1,0 +1,7 @@
+{
+  "name": "SnapLearn English",
+  "description": "Point your camera at objects to learn their English names, pronunciation, and example sentences instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
